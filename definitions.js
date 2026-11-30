@@ -202114,7 +202114,7 @@ defExports.escort = makeAuto({
     COLOR: 241,
     BODY: {
         FOV: 1,
-        SPEED: 0,
+        SPEED: base.SPEED * 0.4,
         ACCELERATION: 0,
         DAMAGE: base.DAMAGE * 1.5,
         SHIELD: base.SHIELD * 3,
@@ -202167,28 +202167,28 @@ defExports.escortAI = makeAuto({
 defExports.escortMachine = {
     PARENT: [defExports.escort],
     LABEL: 'Machine Escort',
-    GUNS: [{
+    GUNS: [ {
+        POSITION: [6, 10, 1, 7, -8, 0, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.pellet]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [6, 10, 1, 7, 8, 0, 0.5],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.pellet]),
+            TYPE: defExports.bullet
+        }
+    }, {
         POSITION: [16, 10, 1.4, 8, 0, 0, 0],
         PROPERTIES: {
-            SHOOT_SETTINGS: combineStats([g.basic, g.mach, g.chain, g.mach_smaller, g.fast]),
+            SHOOT_SETTINGS: combineStats([g.basic, g.mach, g.chain, g.mach_smaller]),
             TYPE: defExports.bullet
         }
     }, {
         POSITION: [16, 10, 1.4, 12, 0, 0, 0],
         PROPERTIES: {
-            SHOOT_SETTINGS: combineStats([g.basic, g.mach, g.chain, g.mach_smaller, g.fast]),
-            TYPE: defExports.bullet
-        }
-    }, {
-        POSITION: [8, 6, 1, 12, 8, 8, 0],
-        PROPERTIES: {
-            SHOOT_SETTINGS: combineStats([g.basic, g.pellet]),
-            TYPE: defExports.bullet
-        }
-    }, {
-        POSITION: [8, 6, 1, 12, 8, -8, 0.5],
-        PROPERTIES: {
-            SHOOT_SETTINGS: combineStats([g.basic, g.pellet]),
+            SHOOT_SETTINGS: combineStats([g.basic, g.mach, g.chain, g.mach_smaller]),
             TYPE: defExports.bullet
         }
     }]
