@@ -14120,7 +14120,7 @@ defExports.dual = {
     LABEL: 'Dual',
     DANGER: 7,
     BODY: {
-        ACCELARATION: base.ACCEL * .7,
+        ACCELERATION: base.ACCEL * .7,
         FOV: 1.25
     },
     GUNS: [{
@@ -14940,7 +14940,7 @@ defExports.battleship = {
     DANGER: 7,
     STAT_NAMES: statNames.swarm,
     BODY: {
-        ACCELARATION: base.ACCEL * .8,
+        ACCELERATION: base.ACCEL * .8,
         FOV: 1.2
     },
     GUNS: [{
@@ -14983,7 +14983,7 @@ defExports.tempest = {
     DANGER: 7,
     STAT_NAMES: statNames.swarm,
     BODY: {
-        ACCELARATION: base.ACCEL * .8,
+        ACCELERATION: base.ACCEL * .8,
         FOV: 1.2
     },
     TOOLTIP: "Right click to make the circle smaller. Doing so reduces the lifespan of the drones.",
@@ -15017,7 +15017,7 @@ defExports.carrier = {
     DANGER: 7,
     STAT_NAMES: statNames.swarm,
     BODY: {
-        ACCELARATION: base.ACCEL * .7,
+        ACCELERATION: base.ACCEL * .7,
         SPEED: base.SPEED * .95,
         FOV: 1.25
     },
@@ -15050,7 +15050,7 @@ defExports.scarriertest = {
     DANGER: 7,
     STAT_NAMES: statNames.swarm,
     BODY: {
-        ACCELARATION: base.ACCEL * .7,
+        ACCELERATION: base.ACCEL * .7,
         SPEED: base.SPEED * .95,
         FOV: 1.25
     },
@@ -17174,7 +17174,7 @@ defExports.sentry = {
     BODY: {
         FOV: 1.05,
         SPEED: base.SPEED * .95,
-        ACCELARATION: base.ACCEL * .95,
+        ACCELERATION: base.ACCEL * .95,
         HEALTH: base.HEALTH * 1
     },
     MOTION_TYPE: 'motor',
@@ -17219,7 +17219,7 @@ defExports.eliteSprayer = {
     BODY: {
         FOV: 1.15,
         SPEED: base.SPEED * .25,
-        ACCELARATION: base.ACCEL * .75,
+        ACCELERATION: base.ACCEL * .75,
         HEALTH: 1000,
         DAMAGE: base.DAMAGE * 1.25
     },
@@ -17256,7 +17256,7 @@ defExports.eliteDestroyer = {
         HEALTH: 2500,
         DAMAGE: base.DAMAGE * 1.5,
         SPEED: base.SPEED * .25,
-        ACCELARATION: base.ACCEL * .75
+        ACCELERATION: base.ACCEL * .75
     },
     GUNS: [{
         POSITION: [5, 16, 1, 6, 0, 180, 0],
@@ -17315,7 +17315,7 @@ defExports.palisade = {
         FOV: 1.15,
         RESIST: 50,
         SPEED: base.SPEED * .25,
-        ACCELARATION: base.ACCEL * .5,
+        ACCELERATION: base.ACCEL * .5,
         HEALTH: 250,
         DAMAGE: 10,
         PENETRATION: .25,
@@ -17376,7 +17376,7 @@ defExports.eliteGunner = {
         SHIELD: base.SHIELD * 1.5,
         DAMAGE: base.DAMAGE * 1.5,
         SPEED: base.SPEED * .25,
-        ACCELARATION: base.ACCEL * .75
+        ACCELERATION: base.ACCEL * .75
     },
     GUNS: [{
         POSITION: [14, 16, 1, 0, 0, 180, 0]
@@ -17684,7 +17684,7 @@ defExports.defender1 = {
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .35,
-        ACCELARATION: base.ACCEL * .4
+        ACCELERATION: base.ACCEL * .4
     },
     FACING_TYPE: 'autospin',
     BOSS_TIER_TYPE: 9,
@@ -17742,7 +17742,7 @@ defExports.defender2 = makeAuto({
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .35,
-        ACCELARATION: base.ACCEL * .4
+        ACCELERATION: base.ACCEL * .4
     },
     FACING_TYPE: 'autospin',
     BOSS_TIER_TYPE: 9,
@@ -17907,7 +17907,7 @@ defExports.octogeddon = {
         DAMAGE: base.DAMAGE * 1.1,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .3,
-        ACCELARATION: base.ACCEL * .5
+        ACCELERATION: base.ACCEL * .5
     },
     FACING_TYPE: 'autospin',
     TURRETS: [{
@@ -18255,7 +18255,7 @@ defExports.pentagonCrasher = {
     EVOLUTIONS: [
         ["pentagonCrasher", 60],
         ["hexagonCrasher", 30],
-        ["sentinelAI", 10]
+        ["sentinelRamAI", 10]
     ],
 };
 defExports.hexagonCrasher = {
@@ -18288,7 +18288,10 @@ defExports.heptagonCrasher = {
     VALUE: 2700,
     SIZE: 25,
     SHAPE: 7,
-    EVOLUTIONS: [],
+    EVOLUTIONS: [
+        ["heptagonCrasher", 90],
+        ["escortAI", 10]
+    ],
 };
 defExports.seerCrasher = {
     PARENT: [defExports.crasher],
@@ -18507,7 +18510,7 @@ defExports.varpAI = {
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .5,
         SPEED: base.SPEED * .15,
-        ACCELARATION: base.ACCEL * .275
+        ACCELERATION: base.ACCEL * .275
     },
     GUNS: [{
         POSITION: [6, 6, 1.2, 2, 0, 180, 0],
@@ -18770,7 +18773,7 @@ defExports.fallenBooster = {
     BODY: {
         HEALTH: 1000,
         REGEN: base.REGEN * .5,
-        ACCELARATION: base.ACCEL * .5,
+        ACCELERATION: base.ACCEL * .5,
         PUSHABILITY: .4
     },
     COLOR: 18,
@@ -19784,7 +19787,7 @@ defExports.hexadecagor = {
     BODY: {
         HEALTH: 1000,
         SPEED: 1.31,
-        ACCELARATION: .8,
+        ACCELERATION: .8,
         FOV: .85
     },
     STAT_NAMES: statNames.generic,
@@ -20233,7 +20236,7 @@ defExports.leviathan = makeAuto({
         HEALTH: 750,
         DAMAGE: base.DAMAGE * 1.2,
         SPEED: base.SPEED * .2,
-        ACCELARATION: base.ACCEL * .5
+        ACCELERATION: base.ACCEL * .5
     },
     GUNS: [{
         POSITION: [3, 8.9, 1.05, 8, 0, 36, 0],
@@ -22572,7 +22575,7 @@ defExports.triCruiser = {
     LABEL: 'Battlewagon',
     DANGER: 7,
     BODY: {
-        ACCELARATION: base.ACCEL * .7,
+        ACCELERATION: base.ACCEL * .7,
         SPEED: base.SPEED * .9,
         FOV: 1.2
     },
@@ -26318,7 +26321,7 @@ defExports.beehive = {
     DANGER: 7,
     STAT_NAMES: statNames.swarm,
     BODY: {
-        ACCELARATION: base.ACCEL * .7,
+        ACCELERATION: base.ACCEL * .7,
         SPEED: base.SPEED * .85,
         FOV: 1.2
     },
@@ -44957,7 +44960,7 @@ defExports.tripleDual = {
     LABEL: 'Trio',
     DANGER: 7, //7.5
     BODY: {
-        ACCELARATION: base.ACCEL * .7,
+        ACCELERATION: base.ACCEL * .7,
         SPEED: base.SPEED * .9,
         FOV: 1.25
     },
@@ -47728,7 +47731,7 @@ defExports.predatorDual = {
     LABEL: 'X-Dual',
     DANGER: 7,
     BODY: {
-        ACCELARATION: base.ACCEL * .75,
+        ACCELERATION: base.ACCEL * .75,
         SPEED: base.SPEED * .95,
         FOV: 1.3
     },
@@ -50953,7 +50956,7 @@ defExports.speeder = {
     BODY: {
         HEALTH: base.HEALTH * .5,
         SHIELD: base.SHIELD * .5,
-        ACCELARATION: base.ACCEL * .9,
+        ACCELERATION: base.ACCEL * .9,
         DENSITY: base.DENSITY * .2
     },
     GUNS: [{
@@ -51013,7 +51016,7 @@ defExports.fatCarrier = {
     DANGER: 7,
     STAT_NAMES: statNames.swarm,
     BODY: {
-        ACCELARATION: base.ACCEL * .7,
+        ACCELERATION: base.ACCEL * .7,
         SPEED: base.SPEED * .8,
         FOV: 1.25
     },
@@ -52554,7 +52557,7 @@ defExports.invisiCarrier = {
     DANGER: 7,
     STAT_NAMES: statNames.swarm,
     BODY: {
-        ACCELARATION: base.ACCEL * .675,
+        ACCELERATION: base.ACCEL * .675,
         SPEED: base.SPEED * .9,
         FOV: 1.25
     },
@@ -52939,7 +52942,7 @@ defExports.invisibattleship = {
     DANGER: 7,
     STAT_NAMES: statNames.swarm,
     BODY: {
-        ACCELARATION: base.ACCEL * .775,
+        ACCELERATION: base.ACCEL * .775,
         FOV: 1.2
     },
     INVISIBLE: [.08, .02, .02],
@@ -55602,7 +55605,7 @@ defExports.doubleDual = {
     LABEL: 'Two-X-Two', //Flank Dual
     DANGER: 7,
     BODY: {
-        ACCELARATION: base.ACCEL * .7,
+        ACCELERATION: base.ACCEL * .7,
         SPEED: base.SPEED * .9,
         FOV: 1.25
     },
@@ -58303,7 +58306,7 @@ defExports.gunnerDual = {
     LABEL: 'Gunner Dual',
     DANGER: 7,
     BODY: {
-        ACCELARATION: base.ACCEL * .8,
+        ACCELERATION: base.ACCEL * .8,
         FOV: 1.1
     },
     GUNS: [{
@@ -61249,7 +61252,7 @@ defExports.beehive2 = {
     DANGER: 7,
     STAT_NAMES: statNames.swarm,
     BODY: {
-        ACCELARATION: base.ACCEL * .5,
+        ACCELERATION: base.ACCEL * .5,
         SPEED: base.SPEED * .75,
         FOV: 1.2
     },
@@ -61465,7 +61468,7 @@ defExports.beedrive = {
     LABEL: 'Melittidae',
     DANGER: 7,
     BODY: {
-        ACCELARATION: base.ACCEL * .7,
+        ACCELERATION: base.ACCEL * .7,
         SPEED: base.SPEED * .8,
         FOV: 1.2
     },
@@ -70344,7 +70347,7 @@ defExports.armySentry = {
     BODY: {
         FOV: 1.05,
         SPEED: base.SPEED * .95,
-        ACCELARATION: base.ACCEL * .95
+        ACCELERATION: base.ACCEL * .95
     },
     MOTION_TYPE: 'motor',
     FACING_TYPE: 'locksFacing',
@@ -71121,7 +71124,7 @@ defExports.pulsar = {
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .3,
-        ACCELARATION: base.ACCEL * .3
+        ACCELERATION: base.ACCEL * .3
     },
     GUNS: [{
         POSITION: [5, 7, -0.5, 4.5, 0, 180, 0]
@@ -71168,7 +71171,7 @@ defExports.aquamarine = {
         DAMAGE: base.DAMAGE * 1.2,
         REGEN: base.REGEN * .5,
         SPEED: base.SPEED * .25,
-        ACCELARATION: base.ACCEL * .4
+        ACCELERATION: base.ACCEL * .4
     },
     MAX_CHILDREN: 16,
     GUNS: [{
@@ -71282,7 +71285,7 @@ defExports.sounderCarrier = {
     LABEL: 'Conveyor',
     DANGER: 7,
     BODY: {
-        ACCELARATION: base.ACCEL * .65,
+        ACCELERATION: base.ACCEL * .65,
         SPEED: base.SPEED * .9,
         FOV: 1.275
     },
@@ -72075,7 +72078,7 @@ defExports.flashSentry = {
     BODY: {
         FOV: 1.05,
         SPEED: base.SPEED * 1.1,
-        ACCELARATION: base.ACCEL * 1.1
+        ACCELERATION: base.ACCEL * 1.1
     },
     GUNS: [{
         POSITION: [9, 6.5, 1.45, 0, 0, 180, 0],
@@ -72093,7 +72096,7 @@ defExports.flashGunnerSentry = {
     BODY: {
         FOV: 1.05,
         SPEED: base.SPEED * 1.1,
-        ACCELARATION: base.ACCEL * 1.1
+        ACCELERATION: base.ACCEL * 1.1
     },
     GUNS: [{
         POSITION: [7, 1, 1, -2, 9, 180, .5],
@@ -72621,7 +72624,7 @@ defExports.collider = {
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .5,
         SPEED: base.SPEED * .15,
-        ACCELARATION: base.ACCEL * .275
+        ACCELERATION: base.ACCEL * .275
     },
     GUNS: [{
         POSITION: [3, 5, 1.2, 8, 0, 25.714, 0],
@@ -72757,7 +72760,7 @@ defExports.icecollider = {
         DAMAGE: base.DAMAGE * 1.5,
         REGEN: base.REGEN * .5,
         SPEED: base.SPEED * .15,
-        ACCELARATION: base.ACCEL * .275
+        ACCELERATION: base.ACCEL * .275
     },
     ON_DEALT_DAMAGE: (me, them) => {
         ice(them, 2, 2);
@@ -72971,7 +72974,7 @@ defExports.deltrablade = {
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .3,
-        ACCELARATION: base.ACCEL * .3
+        ACCELERATION: base.ACCEL * .3
     },
     GUNS: [{
         POSITION: [11, 5, 1, -2, 0, 60, 0]
@@ -73072,7 +73075,7 @@ defExports.greendeltrablade = {
         DAMAGE: base.DAMAGE * 1.5,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .3,
-        ACCELARATION: base.ACCEL * .3
+        ACCELERATION: base.ACCEL * .3
     },
     ON_DEALT_DAMAGE: (me, them) => {
         poison(me, them, 2, 2);
@@ -73221,7 +73224,7 @@ defExports.messenger = {
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .3,
-        ACCELARATION: base.ACCEL * .3
+        ACCELERATION: base.ACCEL * .3
     },
     GUNS: [{
         POSITION: [2, 10, 1.2, 8, 3, 123, 0],
@@ -73328,7 +73331,7 @@ defExports.icemessenger = {
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .3,
-        ACCELARATION: base.ACCEL * .3
+        ACCELERATION: base.ACCEL * .3
     },
     ON_DEALT_DAMAGE: (me, them) => {
         ice(them, 2, 2);
@@ -73524,7 +73527,7 @@ defExports.gunship = {
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .3,
-        ACCELARATION: base.ACCEL * .3
+        ACCELERATION: base.ACCEL * .3
     },
     GUNS: [{
         POSITION: [11, 4.5, 1, 1, 7, 180, 0],
@@ -73907,7 +73910,7 @@ defExports.industrian = makeAuto({
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .3,
-        ACCELARATION: base.ACCEL * .3
+        ACCELERATION: base.ACCEL * .3
     },
     GUNS: [],
     TURRETS: []
@@ -74522,7 +74525,7 @@ defExports.trapeFighter = {
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .3,
-        ACCELARATION: base.ACCEL * .3
+        ACCELERATION: base.ACCEL * .3
     },
     GUNS: [{
         POSITION: [12, 2, 1, 0, -2.35, 0, 0],
@@ -74593,7 +74596,7 @@ defExports.visUltima = {
         HEALTH: 1500,
         REGEN: base.REGEN * .25,
         SPEED: base.SPEED * .3,
-        ACCELARATION: base.ACCEL * .3
+        ACCELERATION: base.ACCEL * .3
     },
     GUNS: [{
         POSITION: [4, 3, 1, 0, 0, 0, 0],
@@ -81279,7 +81282,7 @@ defExports.varp = {
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .5,
         SPEED: base.SPEED * .15,
-        ACCELARATION: base.ACCEL * .275
+        ACCELERATION: base.ACCEL * .275
     },
     GUNS: [{
         POSITION: [6, 12, 1.2, 2, 0, 180, 0],
@@ -84425,7 +84428,7 @@ defExports.variblade = {
     DANGER: 7,
     STAT_NAMES: statNames.generic,
     BODY: {
-        ACCELARATION: base.ACCEL * .7,
+        ACCELERATION: base.ACCEL * .7,
         SPEED: base.SPEED * 1.3,
         FOV: 1.265,
         HEALTH: base.HEALTH * .7
@@ -88998,7 +89001,7 @@ defExports.bitskrieg = {
     BODY: {
         HEALTH: 1000,
         REGEN: base.REGEN * .5,
-        ACCELARATION: base.ACCEL * .5,
+        ACCELERATION: base.ACCEL * .5,
         PUSHABILITY: .4
     },
     SHAPE: 4,
@@ -91177,7 +91180,7 @@ defExports.xyv = makeAuto({
         DAMAGE: base.DAMAGE * 1.1,
         REGEN: base.REGEN * .25,
         SPEED: base.SPEED * .35,
-        ACCELARATION: base.ACCEL * .35
+        ACCELERATION: base.ACCEL * .35
     },
     TURRETS: [{
         POSITION: [3, 15, 0, 0, 170, 0],
@@ -91286,7 +91289,7 @@ defExports.antilife = makeAuto({
         DAMAGE: 10,
         REGEN: base.REGEN * .25,
         SPEED: base.SPEED * .35,
-        ACCELARATION: base.ACCEL * .35
+        ACCELERATION: base.ACCEL * .35
     },
     TURRETS: [{
         POSITION: [3, 15, 0, 0, 270, 0],
@@ -91539,7 +91542,7 @@ defExports.astra = {
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .35,
-        ACCELARATION: base.ACCEL * .4
+        ACCELERATION: base.ACCEL * .4
     },
     FACING_TYPE: 'autospin',
     TURRETS: [{
@@ -97960,7 +97963,7 @@ defExports.article13 = {
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .3,
-        ACCELARATION: base.ACCEL * .3
+        ACCELERATION: base.ACCEL * .3
     },
     TURRETS: []
 };
@@ -98817,7 +98820,7 @@ defExports.nonation = {
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .3,
-        ACCELARATION: base.ACCEL * .3
+        ACCELERATION: base.ACCEL * .3
     },
     GUNS: [],
     TURRETS: []
@@ -98852,7 +98855,7 @@ defExports.chk1 = makeAuto({
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .3,
-        ACCELARATION: base.ACCEL * .3
+        ACCELERATION: base.ACCEL * .3
     },
     GUNS: [{
         POSITION: [5, 7, -0.5, 4.5, 0, 180, 0]
@@ -98922,7 +98925,7 @@ defExports.chk2 = makeAuto({
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .3,
-        ACCELARATION: base.ACCEL * .3
+        ACCELERATION: base.ACCEL * .3
     },
     GUNS: [{
         POSITION: [5, 7, -0.5, 4.5, 0, 180, 0]
@@ -98999,7 +99002,7 @@ defExports.chk3 = {
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .3,
-        ACCELARATION: base.ACCEL * .3
+        ACCELERATION: base.ACCEL * .3
     },
     GUNS: [{
         POSITION: [5, 7, -0.5, 4.5, 0, 180, 0]
@@ -99061,7 +99064,7 @@ defExports.vacuole = {
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .3,
-        ACCELARATION: base.ACCEL * .3
+        ACCELERATION: base.ACCEL * .3
     },
     GUNS: [{
         POSITION: [30, 6, 1, 0, 0, 45, 0]
@@ -99595,7 +99598,7 @@ defExports.sassafras = makeAuto({
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .3,
-        ACCELARATION: base.ACCEL * .3
+        ACCELERATION: base.ACCEL * .3
     },
     GUNS: [{
         POSITION: [3, 4, 1.6, 8, 0, 0, 0],
@@ -99807,7 +99810,7 @@ defExports.sarfassas = {
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .3,
-        ACCELARATION: base.ACCEL * .3
+        ACCELERATION: base.ACCEL * .3
     },
     GUNS: [{
         POSITION: [3, 4, 1.6, 8, 0, 0, 0],
@@ -99976,7 +99979,7 @@ defExports.sassafrasSupreme = makeAuto({
         DAMAGE: 4,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .3,
-        ACCELARATION: base.ACCEL * .3
+        ACCELERATION: base.ACCEL * .3
     },
     GUNS: [],
     TURRETS: [{
@@ -100160,7 +100163,7 @@ defExports.rSassSupreme = makeAuto({
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .3,
-        ACCELARATION: base.ACCEL * .3
+        ACCELERATION: base.ACCEL * .3
     },
     GUNS: [],
     TURRETS: []
@@ -101325,7 +101328,7 @@ defExports.battledrive = {
     DANGER: 7,
     STAT_NAMES: statNames.swarm,
     BODY: {
-        ACCELARATION: base.ACCEL * .8,
+        ACCELERATION: base.ACCEL * .8,
         FOV: 1.2
     },
     GUNS: [{
@@ -101388,7 +101391,7 @@ defExports.eliteInferno = makeAuto({
     BODY: {
         FOV: 1.15,
         SPEED: base.SPEED * .25,
-        ACCELARATION: base.ACCEL * .75,
+        ACCELERATION: base.ACCEL * .75,
         HEALTH: 950,
         DAMAGE: base.DAMAGE * 1.25
     },
@@ -101533,7 +101536,7 @@ defExports.ultMultitool = {
     BODY: {
         FOV: 1.15,
         SPEED: base.SPEED * .25,
-        ACCELARATION: base.ACCEL * .75,
+        ACCELERATION: base.ACCEL * .75,
         HEALTH: 950,
         DAMAGE: base.DAMAGE * 1.25
     },
@@ -101728,7 +101731,7 @@ defExports.eliteRifle = {
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .3,
-        ACCELARATION: base.ACCEL * .3
+        ACCELERATION: base.ACCEL * .3
     },
     GUNS: [],
     TURRETS: []
@@ -101987,7 +101990,7 @@ defExports.legendaryQuadralMachine = makeAuto({
     BODY: {
         FOV: 1.1,
         SPEED: 1.1,
-        ACCELARATION: base.ACCEL * .5,
+        ACCELERATION: base.ACCEL * .5,
         HEALTH: 2500,
         DAMAGE: base.DAMAGE * 1.2
     },
@@ -102610,7 +102613,7 @@ defExports.hyperion = makeAuto(makeHybrid({
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .3,
-        ACCELARATION: base.ACCEL * .3
+        ACCELERATION: base.ACCEL * .3
     },
     GUNS: [{
         POSITION: [21, 14, 1, 0, 0, 0, 0],
@@ -102777,7 +102780,7 @@ defExports.puzzlePieceBoss = makeAuto({
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .3,
-        ACCELARATION: base.ACCEL * .3
+        ACCELERATION: base.ACCEL * .3
     },
     TURRETS: [{
         POSITION: [5.5, 0, 11.55, 0, 360, 1],
@@ -103090,7 +103093,7 @@ defExports.fueron = makeAuto({ // https://cdn.discordapp.com/attachments/4518541
         DAMAGE: 6.75,
         REGEN: base.REGEN * .75,
         SPEED: 0.9,
-        ACCELARATION: base.ACCEL * .3
+        ACCELERATION: base.ACCEL * .3
     },
     GUNS: [{
         POSITION: [2, 4, 1.2, 7.75, 0, 0, 0],
@@ -103852,7 +103855,7 @@ defExports.speedRedes = {
     BODY: {
         HEALTH: base.HEALTH * .5,
         SHIELD: base.SHIELD * .5,
-        ACCELARATION: base.ACCEL * .9,
+        ACCELERATION: base.ACCEL * .9,
         DENSITY: base.DENSITY * .2
     },
     GUNS: [{
@@ -104094,7 +104097,7 @@ defExports.conquistador = {
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .3,
-        ACCELARATION: base.ACCEL * .3
+        ACCELERATION: base.ACCEL * .3
     },
     GUNS: [],
     TURRETS: []
@@ -108172,7 +108175,7 @@ defExports.triSeeker = makeAuto({
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .35,
-        ACCELARATION: base.ACCEL * .4
+        ACCELERATION: base.ACCEL * .4
     },
     FACING_TYPE: 'autospin',
     GUNS: [{
@@ -108238,7 +108241,7 @@ defExports.bowCore = makeAuto({
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .3,
-        ACCELARATION: base.ACCEL * .3
+        ACCELERATION: base.ACCEL * .3
     },
     FACING_TYPE: 'autospin',
     CONTROLLERS: ['alwaysFire'],
@@ -108326,7 +108329,7 @@ defExports.bow = makeAuto({
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .3,
-        ACCELARATION: base.ACCEL * .3
+        ACCELERATION: base.ACCEL * .3
     },
     FACING_TYPE: 'smoothWithMotion',
     TURRETS: [{
@@ -113159,7 +113162,7 @@ defExports.hf61Top = makeAuto({
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .35,
-        ACCELARATION: base.ACCEL * .4
+        ACCELERATION: base.ACCEL * .4
     },
     GUNS: [],
     TURRETS: []
@@ -113188,7 +113191,7 @@ defExports.hf61 = makeAuto({
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .35,
-        ACCELARATION: base.ACCEL * .4
+        ACCELERATION: base.ACCEL * .4
     },
     FACING_TYPE: 'autospin',
     GUNS: []
@@ -114913,7 +114916,7 @@ defExports.fireworkBoss = {
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .3,
-        ACCELARATION: base.ACCEL * .3
+        ACCELERATION: base.ACCEL * .3
     },
     GUNS: []
 };
@@ -115420,7 +115423,7 @@ defExports.superbird = {
     BODY: {
         HEALTH: 1000,
         REGEN: base.REGEN * .5,
-        ACCELARATION: base.ACCEL * .5,
+        ACCELERATION: base.ACCEL * .5,
         PUSHABILITY: .4
     },
     COLOR: 214,
@@ -117731,7 +117734,7 @@ defExports.eliteDefender = {
     BODY: {
         FOV: 1.15,
         SPEED: base.SPEED * .25,
-        ACCELARATION: base.ACCEL * .75,
+        ACCELERATION: base.ACCEL * .75,
         HEALTH: 9500,
         DAMAGE: base.DAMAGE * 1.25
     },
@@ -118830,7 +118833,7 @@ defExports.eliteSidewind = {
     BODY: {
         FOV: 1.15,
         SPEED: base.SPEED * .25,
-        ACCELARATION: base.ACCEL * .75,
+        ACCELERATION: base.ACCEL * .75,
         HEALTH: 1000,
         DAMAGE: base.DAMAGE * 1.25
     },
@@ -119997,7 +120000,7 @@ defExports.jetBoss = {
     BODY: {
         HEALTH: 1000,
         REGEN: base.REGEN * .5,
-        ACCELARATION: base.ACCEL * .5,
+        ACCELERATION: base.ACCEL * .5,
         PUSHABILITY: .4
     },
     COLOR: 31,
@@ -120154,7 +120157,7 @@ defExports.sounderBeehive = {
     DANGER: 7,
     STAT_NAMES: statNames.swarm,
     BODY: {
-        ACCELARATION: base.ACCEL * .6,
+        ACCELERATION: base.ACCEL * .6,
         SPEED: base.SPEED * .75,
         FOV: 1.25
     },
@@ -120627,7 +120630,7 @@ defExports.ship36 = {
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .35,
-        ACCELARATION: base.ACCEL * .4
+        ACCELERATION: base.ACCEL * .4
     },
     FACING_TYPE: 'autospin',
     TURRETS: []
@@ -120763,7 +120766,7 @@ defExports.king = {
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .35,
-        ACCELARATION: base.ACCEL * .4
+        ACCELERATION: base.ACCEL * .4
     },
     GUNS: [{
         POSITION: [4, 3, 1.7, 13, 0, 180, 0],
@@ -122735,7 +122738,7 @@ defExports.spreaderBoss = {
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .3,
-        ACCELARATION: base.ACCEL * .3
+        ACCELERATION: base.ACCEL * .3
     },
     FACING_TYPE: 'autospin',
     GUNS: [{
@@ -123533,7 +123536,7 @@ defExports.oldTwinDestroyB = {
     DANGER: 8,
     BODY: {
         SPEED: base.SPEED * .75,
-        ACCELARATION: base.ACCEL * .75,
+        ACCELERATION: base.ACCEL * .75,
     },
     GUNS: [{
         POSITION: [12, 7, 1, .15, 6.7, 50, 0],
@@ -129387,7 +129390,7 @@ defExports.spyeeter = {
     BODY: {
         HEALTH: base.HEALTH * .5,
         SHIELD: base.SHIELD * .5,
-        ACCELARATION: base.ACCEL * .9,
+        ACCELERATION: base.ACCEL * .9,
         DENSITY: base.DENSITY * .2
     },
     GUNS: [{
@@ -130733,7 +130736,7 @@ defExports.invariant = {
     DANGER: 7,
     STAT_NAMES: statNames.generic,
     BODY: {
-        ACCELARATION: base.ACCEL * .9,
+        ACCELERATION: base.ACCEL * .9,
         SPEED: base.SPEED * 1.1,
         FOV: 1.265
     },
@@ -130820,7 +130823,7 @@ defExports.invariable = {
     DANGER: 7,
     STAT_NAMES: statNames.generic,
     BODY: {
-        ACCELARATION: base.ACCEL * .9,
+        ACCELERATION: base.ACCEL * .9,
         SPEED: base.SPEED * 1.1,
         FOV: 1.25
     },
@@ -130877,7 +130880,7 @@ defExports.invariantdrive = {
     DANGER: 7,
     STAT_NAMES: statNames.generic,
     BODY: {
-        ACCELARATION: base.ACCEL * .9,
+        ACCELERATION: base.ACCEL * .9,
         SPEED: base.SPEED * 1.1,
         FOV: 1.265
     },
@@ -130908,7 +130911,7 @@ defExports.invariantBoost = {
     DANGER: 7,
     STAT_NAMES: statNames.generic,
     BODY: {
-        ACCELARATION: base.ACCEL * .9,
+        ACCELERATION: base.ACCEL * .9,
         SPEED: base.SPEED * .9,
         FOV: 1.275
     },
@@ -131033,7 +131036,7 @@ defExports.invariantStorm = makeAuto({
     DANGER: 7,
     STAT_NAMES: statNames.generic,
     BODY: {
-        ACCELARATION: base.ACCEL * .9,
+        ACCELERATION: base.ACCEL * .9,
         SPEED: base.SPEED * 1.1,
         FOV: 1.265
     },
@@ -131163,7 +131166,7 @@ defExports.invariantMultitool = makeAuto({
     DANGER: 7,
     STAT_NAMES: statNames.generic,
     BODY: {
-        ACCELARATION: base.ACCEL * .9,
+        ACCELERATION: base.ACCEL * .9,
         SPEED: base.SPEED * 1.1,
         FOV: 1.265
     },
@@ -131349,7 +131352,7 @@ defExports.detbattleship = {
     DANGER: 7,
     STAT_NAMES: statNames.swarm,
     BODY: {
-        ACCELARATION: base.ACCEL * .8,
+        ACCELERATION: base.ACCEL * .8,
         FOV: 1.2
     },
     GUNS: [{
@@ -134418,7 +134421,7 @@ defExports.arsenalBattleship = {
     DANGER: 7,
     STAT_NAMES: statNames.swarm,
     BODY: {
-        ACCELARATION: base.ACCEL * .8,
+        ACCELERATION: base.ACCEL * .8,
         FOV: 1.25
     },
     GUNS: [{
@@ -135908,7 +135911,7 @@ defExports.magnetar = {
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .3,
-        ACCELARATION: base.ACCEL * .3
+        ACCELERATION: base.ACCEL * .3
     },
     GUNS: [{
         POSITION: [8, 7.5, -0.5, 1.5, 0, 180, 0],
@@ -135962,7 +135965,7 @@ defExports.quasar = {
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .3,
-        ACCELARATION: base.ACCEL * .3
+        ACCELERATION: base.ACCEL * .3
     },
     GUNS: [{
         POSITION: [2, 7, -0.75, 7, 0, 180, 0]
@@ -136807,7 +136810,7 @@ defExports.elitePelleter = {
     BODY: {
         FOV: 1.15,
         SPEED: base.SPEED * .25,
-        ACCELARATION: base.ACCEL * .75,
+        ACCELERATION: base.ACCEL * .75,
         HEALTH: 1000,
         DAMAGE: base.DAMAGE * 1.25
     },
@@ -138384,7 +138387,7 @@ defExports.atrium = makeAuto({
         FOV: 1.15,
         HEALTH: base.HEALTH * 10,
         SPEED: base.SPEED * .25,
-        ACCELARATION: base.ACCEL * .75
+        ACCELERATION: base.ACCEL * .75
     },
     FACING_TYPE: 'autospin',
     GUNS: [{
@@ -143913,7 +143916,7 @@ defExports.dropshipBoss = {
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .5,
-        ACCELARATION: base.ACCEL * .3
+        ACCELERATION: base.ACCEL * .3
     },
     GUNS: [{
         POSITION: [2.95, 4.25, 1.125, -0.15, -8.65, 225, 0],
@@ -145032,7 +145035,7 @@ defExports.swarmDual = {
     LABEL: 'Swarming Dual',
     DANGER: 7,
     BODY: {
-        ACCELARATION: base.ACCEL * .7,
+        ACCELERATION: base.ACCEL * .7,
         FOV: 1.25
     },
     GUNS: [{
@@ -145429,7 +145432,7 @@ defExports.mladicBoss = {
     BODY: {
         FOV: 1.15,
         SPEED: base.SPEED * .25,
-        ACCELARATION: base.ACCEL * .75,
+        ACCELERATION: base.ACCEL * .75,
         HEALTH: 1000,
         DAMAGE: base.DAMAGE * 1.25
     },
@@ -150620,7 +150623,7 @@ defExports.mecha = {
     DANGER: 7,
     HAS_NO_RECOIL: true,
     BODY: {
-        ACCELARATION: base.ACCEL * .75,
+        ACCELERATION: base.ACCEL * .75,
         FOV: 1.1
     },
     TURRETS: [{
@@ -150660,7 +150663,7 @@ defExports.defendermecha = {
     DANGER: 7,
     HAS_NO_RECOIL: true,
     BODY: {
-        ACCELARATION: base.ACCEL * .75,
+        ACCELERATION: base.ACCEL * .75,
         FOV: 1.1
     },
     TURRETS: [{
@@ -150683,7 +150686,7 @@ defExports.gunnermecha = {
     DANGER: 7,
     HAS_NO_RECOIL: true,
     BODY: {
-        ACCELARATION: base.ACCEL * .65,
+        ACCELERATION: base.ACCEL * .65,
         SPEED: base.SPEED * 0.9,
         FOV: 1.075,
     },
@@ -150707,7 +150710,7 @@ defExports.heavymecha = {
     DANGER: 7,
     HAS_NO_RECOIL: true,
     BODY: {
-        ACCELARATION: base.ACCEL * .6,
+        ACCELERATION: base.ACCEL * .6,
         FOV: 1.3
     },
     TURRETS: [{
@@ -150724,7 +150727,7 @@ defExports.warmecha = {
     DANGER: 7,
     HAS_NO_RECOIL: true,
     BODY: {
-        ACCELARATION: base.ACCEL * .585,
+        ACCELERATION: base.ACCEL * .585,
         FOV: 1.1
     },
     GUNS: [{
@@ -154022,7 +154025,7 @@ defExports.beeship = {
     DANGER: 7,
     STAT_NAMES: statNames.swarm,
     BODY: {
-        ACCELARATION: base.ACCEL * .7,
+        ACCELERATION: base.ACCEL * .7,
         SPEED: base.SPEED * .85,
         FOV: 1.2
     },
@@ -155454,7 +155457,7 @@ defExports.acute = {
     DANGER: 7,
     STAT_NAMES: statNames.swarm,
     BODY: {
-        ACCELARATION: base.ACCEL * .8,
+        ACCELERATION: base.ACCEL * .8,
         FOV: 1.2
     },
     GUNS: [{
@@ -158372,7 +158375,7 @@ defExports.valent = {
     DANGER: 7,
     STAT_NAMES: statNames.generic,
     BODY: {
-        ACCELARATION: base.ACCEL * .9,
+        ACCELERATION: base.ACCEL * .9,
         SPEED: base.SPEED * 1.15,
         FOV: 1.3
     },
@@ -158903,7 +158906,7 @@ defExports.eliteMinesweeper = {
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .35,
-        ACCELARATION: base.ACCEL * .4
+        ACCELERATION: base.ACCEL * .4
     },
     SHAPE: 3,
     COLOR: 5,
@@ -160615,7 +160618,7 @@ defExports.solarEclipse = makeAuto({
         DAMAGE: base.DAMAGE * 2,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .5,
-        ACCELARATION: base.ACCEL * .5
+        ACCELERATION: base.ACCEL * .5
     },
     SIZE: 30,
     COLOR: 9,
@@ -161307,7 +161310,7 @@ defExports.radicand = {
     DANGER: 7,
     STAT_NAMES: statNames.generic,
     BODY: {
-        ACCELARATION: base.ACCEL * .9,
+        ACCELERATION: base.ACCEL * .9,
         SPEED: base.SPEED * 1.1,
         FOV: 1.265
     },
@@ -165908,7 +165911,7 @@ defExports.thunderstorm = makeAuto({
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .35,
-        ACCELARATION: base.ACCEL * .4
+        ACCELERATION: base.ACCEL * .4
     },
     FACING_TYPE: 'spinSlowly',
     GUNS: ((out = []) => {
@@ -168596,7 +168599,7 @@ defExports.battlecarrier = {
     DANGER: 7,
     STAT_NAMES: statNames.swarm,
     BODY: {
-        ACCELARATION: base.ACCEL * .7,
+        ACCELERATION: base.ACCEL * .7,
         SPEED: base.SPEED * .95,
         FOV: 1.25
     },
@@ -183081,7 +183084,7 @@ defExports.confidential = {
         FOV: 1.15,
         RESIST: 50,
         SPEED: base.SPEED * .25,
-        ACCELARATION: base.ACCEL * .5,
+        ACCELERATION: base.ACCEL * .5,
         HEALTH: 250,
         DAMAGE: 10,
         PENETRATION: .25,
@@ -184364,7 +184367,7 @@ defExports.neutronStarBoss = {
         DAMAGE: 6,
         REGEN: 0.25,
         SPEED: 2,
-        ACCELARATION: base.ACCEL * .275
+        ACCELERATION: base.ACCEL * .275
     },
     BOSS_TYPE: "supernova",
     GUNS: [{
@@ -188028,7 +188031,7 @@ defExports.streakBoss = {
         SPEED: 3,
         HEALTH: 1250,
         DAMAGE: 5,
-        ACCELARATION: base.ACCEL * 1.1
+        ACCELERATION: base.ACCEL * 1.1
     },
     TURRETS: [{
         POSITION: [5, 5, 3.5, 45, 361, 1],
@@ -188090,7 +188093,7 @@ defExports.goldenstreakBoss = {
         SPEED: 4,
         HEALTH: 1750,
         DAMAGE: 6,
-        ACCELARATION: base.ACCEL * 1.1
+        ACCELERATION: base.ACCEL * 1.1
     },
     TURRETS: [{
         POSITION: [5, 5, 3.5, 45, 361, 1],
@@ -188477,7 +188480,7 @@ defExports.eliteShrapnel = {
     BODY: {
         FOV: 1.15,
         SPEED: base.SPEED * .25,
-        ACCELARATION: base.ACCEL * .75,
+        ACCELERATION: base.ACCEL * .75,
         HEALTH: 1000,
         DAMAGE: base.DAMAGE * 1.25
     },
@@ -188903,7 +188906,7 @@ defExports.eliteDustbowl = {
     BODY: {
         FOV: 1.15,
         SPEED: base.SPEED * .25,
-        ACCELARATION: base.ACCEL * .75,
+        ACCELERATION: base.ACCEL * .75,
         HEALTH: 1000,
         DAMAGE: base.DAMAGE * 1.25
     },
@@ -191701,7 +191704,7 @@ defExports.sassafrasSupremeAIWeaker = {
         DAMAGE: 3,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .35,
-        ACCELARATION: base.ACCEL * .3
+        ACCELERATION: base.ACCEL * .3
     },
     VALUE: 1500000,
     CONTROLLERS: ['nearestDifferentMaster', 'minion', 'canRepel'],
@@ -192139,7 +192142,7 @@ defExports.eliteRifleSanc = {
         DAMAGE: base.DAMAGE * 1.25,
         REGEN: base.REGEN * .75,
         SPEED: base.SPEED * .3,
-        ACCELARATION: base.ACCEL * .3
+        ACCELERATION: base.ACCEL * .3
     },
     GUNS: [],
     TURRETS: [],
@@ -193304,7 +193307,7 @@ defExports.autopilotCarrier = {
     DANGER: 7,
     STAT_NAMES: statNames.swarm,
     BODY: {
-        ACCELARATION: base.ACCEL * .7,
+        ACCELERATION: base.ACCEL * .7,
         SPEED: base.SPEED * .95,
         FOV: 1.375
     },
@@ -193573,7 +193576,7 @@ defExports.diamondSentry = {
     BODY: {
         FOV: 4,
         SPEED: base.SPEED * .5,
-        ACCELARATION: base.ACCEL * .5,
+        ACCELERATION: base.ACCEL * .5,
         HEALTH:  40,
         DAMAGE: 10,
         DENSITY: 60 // bro is fa- I MEAN DENSE PLZ DONT KILL MEEEEEE- *gets killed*
@@ -193613,7 +193616,7 @@ defExports.diamondSentryAI = {
     BODY: {
         FOV: 4,
         SPEED: base.SPEED * .5,
-        ACCELARATION: base.ACCEL * .5,
+        ACCELERATION: base.ACCEL * .5,
         HEALTH:  40,
         DAMAGE: 10,
         DENSITY: 60 // bro is fa- I MEAN DENSE PLZ DONT KILL MEEEEEE- *gets killed*
@@ -194408,7 +194411,7 @@ defExports.triangleGunSentry = {
     BODY: {
         FOV: 1.05,
         SPEED: base.SPEED * .95,
-        ACCELARATION: base.ACCEL * .95,
+        ACCELERATION: base.ACCEL * .95,
         HEALTH: base.HEALTH * 1.6,
         DAMAGE: base.DAMAGE * 1.5
     },
@@ -194433,7 +194436,7 @@ defExports.triangleGunSentryAI = {
     BODY: {
         FOV: 1.05,
         SPEED: base.SPEED * .95,
-        ACCELARATION: base.ACCEL * .95,
+        ACCELERATION: base.ACCEL * .95,
         HEALTH: base.HEALTH * 1.6,
     },
     GUNS: [],
@@ -198594,7 +198597,7 @@ defExports.fallenCrasher = {
     BODY: {
         FOV: 2,
         SPEED: base.SPEED * 1.3,
-        ACCELARATION: base.ACCEL * .1,
+        ACCELERATION: base.ACCEL * .1,
         HEALTH: 200
     },
     MOTION_TYPE: 'motor',
@@ -198890,7 +198893,7 @@ defExports.sentinel = {
     BODY: {
         FOV: 0.8,
         SPEED: base.SPEED * .4,
-        ACCELARATION: 0.003,
+        ACCELERATION: 0.003,
         SHIELD: base.SHIELD * 2.1,
         REGEN: base.REGEN * 0.25,
         HEALTH: base.HEALTH * 1.5
@@ -198920,7 +198923,7 @@ defExports.sentinelAI = {
     BODY: {
         FOV: 0.8,
         SPEED: base.SPEED * .4,
-        ACCELARATION: 0.003,
+        ACCELERATION: 0.003,
         DAMAGE: base.DAMAGE * 1.5,
         SHIELD: base.SHIELD * 2.1,
         REGEN: base.REGEN * 0.25,
@@ -199228,7 +199231,7 @@ defExports.vedette = {
     BODY: {
         FOV: 2.5,
         SPEED: base.SPEED * .2,
-        ACCELARATION: base.ACCEL * .95,
+        ACCELERATION: base.ACCEL * .95,
         HEALTH: base.HEALTH * 1
     },
     MOTION_TYPE: 'motor',
@@ -199255,7 +199258,7 @@ defExports.vedetteAI = {
     BODY: {
         FOV: 2.5,
         SPEED: base.SPEED * .2,
-        ACCELARATION: base.ACCEL * .95,
+        ACCELERATION: base.ACCEL * .95,
         HEALTH: base.HEALTH * 1
     },
     MOTION_TYPE: 'motor',
@@ -199407,7 +199410,7 @@ defExports.convoy = {
     BODY: {
         FOV: 0.5,
         SPEED: base.SPEED * 0.4,
-        ACCELARATION: base.ACCEL * .95,
+        ACCELERATION: base.ACCEL * .95,
         HEALTH: base.HEALTH * 0.3
     },
     MOTION_TYPE: 'motor',
@@ -199430,7 +199433,7 @@ defExports.convoyAI = {
     BODY: {
         FOV: 0.5,
         SPEED: base.SPEED * 0.4,
-        ACCELARATION: base.ACCEL * .95,
+        ACCELERATION: base.ACCEL * .95,
         HEALTH: base.HEALTH * 0.3
     },
     HITS_OWN_TYPE: 'hard',
@@ -199502,7 +199505,7 @@ defExports.convoyLancer = {
     LABEL: 'Lancer Convoy',
     BODY: {
         SPEED: base.SPEED * 0.42,
-        ACCELARATION: base.ACCEL * .1,
+        ACCELERATION: base.ACCEL * .1,
     },
     GUNS: [{
         POSITION: [8, 4, 1.4, 6, 0, 0, 0],
@@ -199534,7 +199537,7 @@ defExports.convoyLancerAI = {
     SKILL: setSkill(7, 0, 0, 0, 7, 7, 3, 5, 7, 6), //bodydamage maxhp wspeed whp wpn wdmg reload movespeed shieldhp shieldreg
     BODY: {
         SPEED: base.SPEED * 0.52,
-        ACCELARATION: base.ACCEL * .5,
+        ACCELERATION: base.ACCEL * .5,
     },
     GUNS: [{
         POSITION: [8, 4, 1.4, 6, 0, 0, 0],
@@ -199578,7 +199581,7 @@ defExports.scout = {
     BODY: {
         FOV: 3,
         SPEED: base.SPEED * 0.4,
-        ACCELARATION: base.ACCEL * .95,
+        ACCELERATION: base.ACCEL * .95,
         HEALTH: base.HEALTH * 0.35
     },
     MOTION_TYPE: 'motor',
@@ -199601,7 +199604,7 @@ defExports.scoutAI = {
     BODY: {
         FOV: 3,
         SPEED: base.SPEED * 0.4,
-        ACCELARATION: base.ACCEL * .95,
+        ACCELERATION: base.ACCEL * .95,
         HEALTH: base.HEALTH * 0.5
     },
     HITS_OWN_TYPE: 'hard',
@@ -199736,7 +199739,7 @@ defExports.outpost = makeAuto({
     BODY: {
         FOV: 1.5,
         SPEED: 0,
-        ACCELARATION: 0,
+        ACCELERATION: 0,
         SHIELD: base.SHIELD * 2.1,
         REGEN: base.REGEN * 0.25,
         HEALTH: base.HEALTH * 2.5
@@ -199762,7 +199765,7 @@ defExports.outpostAI = {
     BODY: {
         FOV: 3,
         SPEED: base.SPEED * 0.4,
-        ACCELARATION: base.ACCEL * .95,
+        ACCELERATION: base.ACCEL * .95,
         HEALTH: base.HEALTH * 0.5
     },
     HITS_OWN_TYPE: 'hard',
@@ -199771,7 +199774,8 @@ defExports.outpostAI = {
     EVOLUTIONS: [
         ["outpostFortressAI", 20],
         ["outpostCrabAI", 20],
-        ["outpostColonyAI", 20]
+        ["outpostColonyAI", 20],
+        ["escortAI", 40]
     ]
 };
 defExports.outpostFortress = {
@@ -202102,6 +202106,93 @@ defExports.flipLauncher = {
         }
     }]
 };
+defExports.escort = makeAuto({
+    PARENT: [defExports.genericTank],
+    DANGER: 8,
+    SIZE: 14,
+    SHAPE: 7,
+    COLOR: 241,
+    BODY: {
+        FOV: 1,
+        SPEED: 0,
+        ACCELERATION: 0,
+        DAMAGE: base.DAMAGE * 1.5,
+        SHIELD: base.SHIELD * 3,
+        REGEN: base.REGEN * 0.4,
+        HEALTH: base.HEALTH * 4
+    },
+    MOTION_TYPE: 'motor',
+    HITS_OWN_TYPE: 'hard',
+    DRAW_HEALTH: true,
+    GIVE_KILL_MESSAGE: true,
+    IS_SENTRY: true,
+    VARIES_IN_SIZE: true
+}, 'Escort');
+defExports.escortAI = makeAuto({
+    PARENT: [defExports.genericTank],
+    TYPE: 'crasher',
+    LABEL: 'Sentinel',
+    DANGER: 7,
+    COLOR: 14,
+    SHAPE: 5,
+    SIZE: 13,
+    SKILL: setSkill(7, 7, 7, 7, 7, 7, 7, 0, 0, 0), //bodydamage maxhp wspeed whp wpn wdmg reload movespeed shieldhp shieldreg
+    VALUE: 35000,
+    VARIES_IN_SIZE: true,
+    CONTROLLERS: ['nearestDifferentMaster', 'mapTargetToGoal'],
+    AI: {
+        NO_LEAD: true
+    },
+    BODY: {
+        FOV: 0.8,
+        SPEED: base.SPEED * .4,
+        ACCELERATION: 0.003,
+        DAMAGE: base.DAMAGE * 1.5,
+        SHIELD: base.SHIELD * 2.1,
+        REGEN: base.REGEN * 0.25,
+        HEALTH: base.HEALTH * 3.5
+    },
+    MOTION_TYPE: 'motor',
+    FACING_TYPE: 'smoothToTarget',
+    HITS_OWN_TYPE: 'hard',
+    HAS_NO_MASTER: true,
+    DRAW_HEALTH: true,
+    GIVE_KILL_MESSAGE: true,
+    EVOLUTIONS: [
+        ["escortMachineAI", 20],
+        ["escortBorerAI", 20],
+        ["escortPoundAI", 20]
+    ]
+}, 'Escort');
+defExports.escortMachine = {
+    PARENT: [defExports.escort],
+    LABEL: 'Machine Escort',
+    GUNS: [{
+        POSITION: [16, 10, 1.4, 8, 0, 0, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.mach, g.chain, g.mach_smaller, g.fast]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [16, 10, 1.4, 12, 0, 0, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.mach, g.chain, g.mach_smaller, g.fast]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [8, 6, 1, 12, 8, 8, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.pellet]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [8, 6, 1, 12, 8, -8, 0.5],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.pellet]),
+            TYPE: defExports.bullet
+        }
+    }]
+};
 
 
 
@@ -202114,7 +202205,7 @@ Make Snipe Guard level 30 and adjust its branches accordingly
 Finish blueRunner
 Make an S-Assassin then make S-Ranger and Hitman branch from it instead of Lumberjack
 Carrier branches (i added auto-carrier thank me later)
-Make Sawtooth // // what do you mean "sawtooth", sounder lancer?
+Make Sawtooth
 Add Pillory
 */
 
