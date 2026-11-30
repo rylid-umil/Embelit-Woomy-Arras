@@ -9743,7 +9743,7 @@ defExports.triangleugly = {
         ACCELERATION: 0.01,
     }
 };
-defExports.fuckinpentagon = {
+defExports.frickinpentagon = {
     PARENT: [defExports.pentagon],
     BODY: {
         ACCELERATION: 0.01,
@@ -72004,12 +72004,12 @@ defExports.morningArmA = {
         TYPE: defExports.morningLimbA
     }]
 };
-defExports.crashfuck = {
+defExports.crashfrick = {
     BODY: {
         RANGE: 1,
     },
     DIE_AT_RANGE: true,
-    BOSS_TYPE: 'crashfuck'
+    BOSS_TYPE: 'crashfrick'
 };
 defExports.kamikazeCrasherLite = {
     PARENT: [defExports.sentryAI],
@@ -81834,7 +81834,7 @@ defExports.rotoMissileAC = {
 };
 defExports.arenaCloserWut = {
     PARENT: [defExports.arenaCloserParent],
-    LABEL: 'Demoman Closer', // Bullshittery
+    LABEL: 'Demoman Closer', // Bstery
     GUNS: [{
         POSITION: [14, 10, -0.5, 9, 0, 0, 0]
     }, {
@@ -85609,7 +85609,6 @@ defExports.half2 = {
         }
     }]
 };
-// violookheredipshit
 defExports.spikedRunner = {
     PARENT: [defExports.genericTank],
     LABEL: 'Spiked Runner',
@@ -89486,7 +89485,7 @@ defExports.america6 = makeAuto(defExports.america5, 'C', {
 defExports.america7 = makeAuto(defExports.america6, 'A', {
     size: 12
 });
-defExports.america0 = makeAuto(defExports.america7, 'AMERICA! FUCK YEAH!', {
+defExports.america0 = makeAuto(defExports.america7, 'AMERICA! HECK YEAH!', {
     type: defExports.machine3gun,
     size: 11
 });
@@ -128796,10 +128795,10 @@ defExports.longCrasher = {
         ["dacaeActive", 10]
     ]
 };
-defExports.pounderOnTheLedgeAndShit = {
+defExports.pounderOnTheLedgeAndStuff = {
     PARENT: [defExports.pounder]
 };
-defExports.pounderOnTheLedgeAndShit.GUNS = defExports.pounder.GUNS.concat({
+defExports.pounderOnTheLedgeAndStuff.GUNS = defExports.pounder.GUNS.concat({
     POSITION: [11.5, 8, -1.8, 4, 0, 0, 0],
     PROPERTIES: {
         SHOOT_SETTINGS: combineStats([g.basic, g.pound]),
@@ -129450,7 +129449,7 @@ defExports.spyeeter = {
 };
 defExports.cruiserThingy = {
     PARENT: [defExports.genericTank],
-    LABEL: 'uhhh fuck',
+    LABEL: 'uhhh frick',
     DANGER: 7,
     STAT_NAMES: statNames.swarm,
     BODY: {
@@ -151135,7 +151134,7 @@ defExports.mp9 = {
 };
 defExports.glassBoosterRetro = {
     PARENT: [defExports.genericTank],
-    LABEL: 'fuck i did it again',
+    LABEL: 'frick i did it again',
     DANGER: 7,
     BODY: {
         HEALTH: base.HEALTH * .2,
@@ -155307,7 +155306,7 @@ defExports.moreZoomSmasher = {
     SKILL_CAP: [12, 0, 0, 0, 0, 12, 12, 12, 12, 12],
     STAT_NAMES: statNames.smasher,
 };
-defExports.invisAcidFuck = {
+defExports.invisAcidFrick = {
     PARENT: [defExports.genericTank],
     LABEL: 'Kobrer',
     DANGER: 7,
@@ -156934,7 +156933,7 @@ defExports.assNapalm = {
         }
     }]
 };
-defExports.bullshitTurretGun = {
+defExports.bsTurretGun = {
     LABEL: 'Auto-3',
     BODY: {
         FOV: 2.5
@@ -156949,24 +156948,24 @@ defExports.bullshitTurretGun = {
         }
     }]
 };
-defExports.bullshitTurret = {
+defExports.bsTurret = {
     LABEL: 'Bull',
     SYNC_TURRET_SKILLS: true,
     FACING_TYPE: 'autospin',
     TURRETS: [{
         POSITION: [11, 8, 0, 0, 190, 0],
-        TYPE: defExports.bullshitTurretGun
+        TYPE: defExports.bsTurretGun
     }, {
         POSITION: [11, 8, 0, 120, 190, 0],
-        TYPE: defExports.bullshitTurretGun
+        TYPE: defExports.bsTurretGun
     }, {
         POSITION: [11, 8, 0, 240, 190, 0],
-        TYPE: defExports.bullshitTurretGun
+        TYPE: defExports.bsTurretGun
     }]
 };
-defExports.bullshit = {
+defExports.bs = {
     PARENT: [defExports.genericTank],
-    LABEL: 'Bullshit',
+    LABEL: 'Bs',
     DANGER: 7,
     BODY: {
         HEALTH: base.HEALTH * .9,
@@ -156983,7 +156982,7 @@ defExports.bullshit = {
     }],
     TURRETS: [{
         POSITION: [12, 0, 0, 0, 0, 1],
-        TYPE: defExports.bullshitTurret
+        TYPE: defExports.bsTurret
     }]
 };
 defExports.kamiMine = {
@@ -159249,7 +159248,7 @@ defExports.skilsaw = {
 defExports.bloodbath = {
     PARENT: [defExports.genericTank],
     LABEL: 'Bloodbath',
-    TOOLTIP: "When you have enough blood, right click to go on a rampage",/*"MANKIND IS DEAD. BLOOD IS FUEL. HELL IS FULL.",*/// Lame as shit bro, need to be helpful to the player, where are we gonna put the ultrakill references??
+    TOOLTIP: "When you have enough blood, right click to go on a rampage",/*"MANKIND IS DEAD. BLOOD IS FUEL. HELL IS FULL.",*/// Lame as heck bro, need to be helpful to the player, where are we gonna put the ultrakill references??
     DISPLAY_TEXT_COLOR: "#ff2222",
     DANGER: 7,
     BODY: {
@@ -172231,7 +172230,7 @@ for (let i = 1; i < 31; i++) {
 
     defExports[`bipod${i}`] = {
         PARENT: [defExports.genericTank],
-        LABEL: 'Animation not done. Gotta do some wizard shit.',
+        LABEL: 'Animation not done. Gotta do some wizard stuff.',
         GUNS: [{
             POSITION: [2.3, 8.3, 1,
                 // y    
@@ -172242,7 +172241,7 @@ for (let i = 1; i < 31; i++) {
             PROPERTIES: {
                 COLOR: 34
             }
-        }, { // idk. do some wizard shit here.
+        }, {
             POSITION: [7, 7, 1, 13.737, -4.681, 0, 0],
             PROPERTIES: {
                 COLOR: 34,
@@ -177243,13 +177242,13 @@ defExports.trueTrueNecromancer = {
         me.variables.canFire = true;
     }
 };
-defExports.droneusedforthebossreferredtoasfuckahedron = {
+defExports.droneusedforthebossreferredtoasfrickahedron = {
     PARENT: [defExports.drone],
     SHAPE: 306
 };
-defExports.fuckahedron = {
+defExports.frickahedron = {
     PARENT: [defExports.genericTank],
-    LABEL: 'Fuckahedron',
+    LABEL: 'Frickahedron',
     DANGER: 7,
     COLOR: 3,
     SIZE: 40,
@@ -177299,7 +177298,7 @@ defExports.fuckahedron = {
         POSITION: [2.5, 14, 1.1, 14, 0, 0, 0],
         PROPERTIES: {
             SHOOT_SETTINGS: combineStats([g.drone, g.double_reload, g.smaller]),
-            TYPE: defExports.droneusedforthebossreferredtoasfuckahedron,
+            TYPE: defExports.droneusedforthebossreferredtoasfrickahedron,
             MAX_CHILDREN: 5,
             AUTOFIRE: true,
         },
@@ -177324,7 +177323,7 @@ defExports.fuckahedron = {
         POSITION: [2.5, 14, 1.1, 14, 0, 90, 0],
         PROPERTIES: {
             SHOOT_SETTINGS: combineStats([g.drone, g.double_reload, g.smaller]),
-            TYPE: defExports.droneusedforthebossreferredtoasfuckahedron,
+            TYPE: defExports.droneusedforthebossreferredtoasfrickahedron,
             MAX_CHILDREN: 5,
             AUTOFIRE: true,
         },
@@ -177349,7 +177348,7 @@ defExports.fuckahedron = {
         POSITION: [2.5, 14, 1.1, 14, 0, 180, 0],
         PROPERTIES: {
             SHOOT_SETTINGS: combineStats([g.drone, g.double_reload, g.smaller]),
-            TYPE: defExports.droneusedforthebossreferredtoasfuckahedron,
+            TYPE: defExports.droneusedforthebossreferredtoasfrickahedron,
             MAX_CHILDREN: 5,
             AUTOFIRE: true,
         },
@@ -177374,7 +177373,7 @@ defExports.fuckahedron = {
         POSITION: [2.5, 14, 1.1, 14, 0, 270, 0],
         PROPERTIES: {
             SHOOT_SETTINGS: combineStats([g.drone, g.double_reload, g.smaller]),
-            TYPE: defExports.droneusedforthebossreferredtoasfuckahedron,
+            TYPE: defExports.droneusedforthebossreferredtoasfrickahedron,
             MAX_CHILDREN: 5,
             AUTOFIRE: true,
         },
@@ -180952,7 +180951,7 @@ defExports.boreasAI = {
     SKILL: setSkill(0, 8, 5, 7, 7, 2, 5, 0, 0, 0),
     BROADCAST_MESSAGE: 'An Eternal hath been struck down!'
 };
-// putting ES-X down here because parents are fuckin annoying
+// putting ES-X down here because parents are frickin annoying
 defExports.ES1gun = {
     LABEL: 'Hunter',
     BODY: {
@@ -185574,7 +185573,7 @@ defExports.mariahBulletPiece = {
         ice(them, 1, 1);
     }
 };
-const gofuckyourself = {
+const gofrickyourself = {
     SHOOT_SETTINGS: combineStats([g.basic, g.flank, g.flank, g.fast]),
     TYPE: defExports.mariahBulletPiece,
     SHOOT_ON_DEATH: true,
@@ -185591,7 +185590,7 @@ defExports.mariahBullet = {
 };
 for (let i = 0; i < 6; i++) defExports.mariahBullet.GUNS.push({
     POSITION: [1, 10, 1, 0, 0, i*60, Infinity],
-    PROPERTIES: gofuckyourself,
+    PROPERTIES: gofrickyourself,
 });
 defExports.mariahArmTurret = {
     PARENT: [defExports.auto3gun],
@@ -202150,7 +202149,7 @@ defExports.pepperspray.UPGRADES_TIER_4 = [defExports.bearspray, defExports.tearg
 defExports.tankthing.UPGRADES_TIER_4 = [defExports.pub, defExports.chime, defExports.rail, defExports.converger, defExports.shank];
 defExports.harp.UPGRADES_TIER_4 = [defExports.chime, defExports.flankHarp, defExports.piano, defExports.hellchoir];
 defExports.fragment.UPGRADES_TIER_4 = [defExports.cement, defExports.pollen];
-defExports.assBlaster.UPGRADES_TIER_4 = [defExports.assinBlaster, defExports.assassinBlaster, defExports.diabetes, defExports.tacoBell, defExports.assBooster, defExports.assNapalm, defExports.bullshit, defExports.assEnder, defExports.assBackwards, defExports.dumptruckMecha, defExports.assidBlaster, defExports.flankPlanter];
+defExports.assBlaster.UPGRADES_TIER_4 = [defExports.assinBlaster, defExports.assassinBlaster, defExports.diabetes, defExports.tacoBell, defExports.assBooster, defExports.assNapalm, defExports.bs, defExports.assEnder, defExports.assBackwards, defExports.dumptruckMecha, defExports.assidBlaster, defExports.flankPlanter];
 defExports.railgun.UPGRADES_TIER_4 = [defExports.shortRailgun, defExports.hybridRailgun, defExports.longRailgun, defExports.megaRailgun, defExports.accelRailgun, defExports.twinRailgun1, defExports.railgun2, defExports.coilgun, defExports.newRailgun3, defExports.railshoe, defExports.autoRailgun, defExports.mailgun, defExports.zke31, defExports.par30];
 
 // Bosses
@@ -202166,7 +202165,7 @@ branch("testbed_boss", "Bosses", [
     defExports.atrium, defExports.terrorhedron, defExports.eliteDefender, defExports.overTitan, defExports.eliteRailgun, defExports.eliteSidewind, defExports.ortho, defExports.jetBoss, defExports.awp24, defExports.testingthing, defExports.rod1, defExports.spreaderBoss, defExports.battlegon, defExports.king,
     defExports.kioskBoss, defExports.orangicus, defExports.ultimateMothership, defExports.eliteDirector, defExports.greenGuardian, defExports.carbonfras, defExports.alphaSentry, defExports.heptazoid0, defExports.eliteXyv, defExports.eliteBattleship, defExports.nestKeeper, defExports.magnetar, defExports.elitePelleter, defExports.ekAnim0,
     defExports.reanimBiohazard, defExports.fallenFighter, defExports.dropshipBoss, defExports.mladicBoss, defExports.eliteEngie, defExports.beggarsBane, defExports.fallenDrifter, defExports.awp39_2, defExports.awpPound, defExports.s2_22, defExports.at4_bw, defExports.hb3_37, defExports.eliteMinesweeper, defExports.hz0,
-    defExports.applicus, defExports.lemonicus, defExports.gegenschein, defExports.ek1WithAShotgun, defExports.eliteCarpenter, defExports.worldDestroyer, defExports.eggBossTier1Face, defExports.thunderstorm, defExports.hollowCenter, defExports.fallenDirigible, defExports.fuckahedron, defExports.confidential, defExports.morningstar, defExports.enragedmorningstar, 
+    defExports.applicus, defExports.lemonicus, defExports.gegenschein, defExports.ek1WithAShotgun, defExports.eliteCarpenter, defExports.worldDestroyer, defExports.eggBossTier1Face, defExports.thunderstorm, defExports.hollowCenter, defExports.fallenDirigible, defExports.frickahedron, defExports.confidential, defExports.morningstar, defExports.enragedmorningstar, 
     defExports.treasury, defExports.greendeltrablade, defExports.icecollider, defExports.voidPentagon, defExports.neutronStarBoss, defExports.legacyAC, defExports.quasar, defExports.biden, defExports.minos, defExports.sisyphus, defExports.boreas, defExports.icemessenger, defExports.cometbetter, defExports.ultimatebetter,
     defExports.moonBoss, defExports.bigVoidPenta, defExports.sorcerer, defExports.enchantress, defExports.exorcistor, defExports.triguardian, defExports.polyamorous, defExports.polyamorous2, defExports.torchmorningstar, defExports.scorchedmorningstar, defExports.pentaguardian, 
     defExports.mariahCarey, defExports.colossusBoss, defExports.bluestar, defExports.sliderBoss, defExports.grudgeBoss, defExports.eliteSanctuary, defExports.roguemothership, defExports.vivisection, defExports.redsection, defExports.greensection,
@@ -202197,7 +202196,7 @@ branch("testbed_primes", "Tertia & Quartus", [
 defExports.testbed_dominator.UPGRADES_TIER_4 = [defExports.destroyerDominator, defExports.gunnerDominator, defExports.trapperDominator, defExports.droneDominator, defExports.autoDominator, defExports.steamrollDominator, defExports.crockettDominator, defExports.dominatormind, defExports.baseProtector, defExports.baseProtectorDestroyer, defExports.swarmerDominator, defExports.pliniDominator, defExports.fortifiedDominator, defExports.outpostGuardian];
 
 // Old tanks :D
-branch("testbed_oldShit", "Old Tanks", [
+branch("testbed_oldStuff", "Old Tanks", [
     defExports.deathStar, defExports.oldMortar, defExports.oldButtButt, defExports.oldQuadTwin,
     defExports.oldSprayer, defExports.oldBattery, defExports.oldTornado
 ]);
@@ -202258,7 +202257,7 @@ defExports.testbed_X_K_X_bosses.UPGRADES_TIER_4 = [defExports.eggBossTier1, defE
 defExports.testbed_misc_laggy.UPGRADES_TIER_4 = [defExports.minigun100, defExports.streamstream, defExports.acStreamstream, defExports.anni360, defExports.streamstream2, defExports.streamstream3, defExports.aaaaa, defExports.engineer360, defExports.boomerEngineer360, defExports.streamstream4, defExports.streamstream5, defExports.alterEagle, defExports.autoAuto5, defExports.autoAutoAuto5, defExports.testbed_misc_laggy_2];
 defExports.testbed_misc_laggy_2.UPGRADES_TIER_4 = [defExports.fact360, defExports.zoomPredator360, defExports.infPred, defExports.glitch100, defExports.hewnPellet360, defExports.streamliner50, defExports.infinitePuntGunner, defExports.america0, defExports.auto222, defExports.auto222222, defExports.eightFlail, defExports.nailplex, defExports.eggplex, defExports.geargrindmindTest, defExports.testbed_misc_laggy_3];
 defExports.testbed_misc_laggy_3.UPGRADES_TIER_4 = [defExports.glitch, defExports.glitchception, defExports.autoGlitch, defExports.gunnerCruiserHybridAutoGlitch, defExports.longMinitrap, defExports.launch360, defExports.horocycle, defExports.redistributor360, defExports.autoRock, defExports.polyShotgun, defExports.quadFlail, defExports.rose, defExports.subduer360, defExports.betaCorpsButMoreOP, defExports.testbed_misc_laggy_4];
-defExports.testbed_misc_laggy_4.UPGRADES_TIER_4 = [defExports.eggBossTier6ception, defExports.solarEclipse, defExports.oganesson, defExports.invisAcidFuck, defExports.spiral, defExports.apothicanOld, defExports.trueTrueNecromancer, defExports.f150, defExports.viralPurge, defExports.ship22Boss, defExports.ultracomedyallergen, defExports.mothershipStack, defExports.thiccBackShield];
+defExports.testbed_misc_laggy_4.UPGRADES_TIER_4 = [defExports.eggBossTier6ception, defExports.solarEclipse, defExports.oganesson, defExports.invisAcidFrick, defExports.spiral, defExports.apothicanOld, defExports.trueTrueNecromancer, defExports.f150, defExports.viralPurge, defExports.ship22Boss, defExports.ultracomedyallergen, defExports.mothershipStack, defExports.thiccBackShield];
 
 // Custom Shapes
 defExports.testbed_custom_shapes.UPGRADES_TIER_4 = [defExports.schoolShooter, defExports.basicAkShooter, defExports.schoolPistol, defExports.basicShooterPistol, defExports.basicHeart, defExports.schoolSniper, defExports.basicShooterSniper, defExports.schoolShotgun, defExports.basicShooterShotgun, defExports.grenadeThrower, defExports.rocketLauncher, defExports.basicRocketLauncher, defExports.maresLegRifle, defExports.basicShooterMaresLegRifle, defExports.testbed_custom_shapes_2];
@@ -202298,7 +202297,7 @@ branch("testbed_infiltration", "Infiltration (WIP)", [
 branch("testbed_crf_tanks", "CRF Tanks", [
     defExports.quadTwin, defExports.hawkBot, defExports.sparrowBot, defExports.hunterEagleBot, defExports.basic2, defExports.auto2rot, defExports.bigStreamstream, defExports.hybridAutoGlitch, defExports.cruiserHybridAutoGlitch, defExports.axolotl, defExports.oldQuadTank,
     defExports.assault, defExports.hivemindTest, defExports.auto1, defExports.watcher, defExports.caltrop, defExports.microshot, defExports.spammer, defExports.splitAnni, defExports.curvedflail, defExports.arenaCPredatorMachine, defExports.smotherer20, defExports.playableAC, defExports.ballpoint, defExports.screwPunt,
-    defExports.pounderOnTheLedgeAndShit, defExports.emp, defExports.apache, defExports.circhester, defExports.shieldAngle, defExports.twinRailgun2, defExports.helicopterthing, defExports.emplacement,
+    defExports.pounderOnTheLedgeAndStuff, defExports.emp, defExports.apache, defExports.circhester, defExports.shieldAngle, defExports.twinRailgun2, defExports.helicopterthing, defExports.emplacement,
     defExports.testbed, defExports.arenaCloser5AI, defExports.machCloserAI, defExports.boostCloserAI
 ]);
 branch("testbed_crf_doms", "CRF Dominators", [
@@ -202438,7 +202437,7 @@ branch("testbed_polygon", "Polygons", [
 defExports.observer.UPGRADES_TIER_4 = [defExports.autoObserver, defExports.rangeObserver, defExports.observerer];
 defExports.rangeObserver.UPGRADES_TIER_4 = [defExports.observer];
 // EVENT DEVELOPER
-defExports.event_bed.UPGRADES_TIER_4 = [defExports.testbed_misc, defExports.testbed_sentry, defExports.testbed_removed, defExports.testbed_oldShit, defExports.testbed_custom_shapes, defExports.testbed_sanctuaries, defExports.dreadnoughts, defExports.basic];
+defExports.event_bed.UPGRADES_TIER_4 = [defExports.testbed_misc, defExports.testbed_sentry, defExports.testbed_removed, defExports.testbed_oldStuff, defExports.testbed_custom_shapes, defExports.testbed_sanctuaries, defExports.dreadnoughts, defExports.basic];
 // DIEP TANKS
 defExports.diepTank.UPGRADES_TIER_1 = [defExports.diepTwin, defExports.diepSniper, defExports.diepMachineGun, defExports.diepFlankGuard];
 
@@ -202485,7 +202484,7 @@ defExports.testbed.UPGRADES_TIER_1 = [
     defExports.embelit,
     defExports.event_bed,
     defExports.testbed_crf,
-    defExports.testbed_oldShit,
+    defExports.testbed_oldStuff,
     defExports.testbed_primes,
     defExports.dreadnoughts,
     defExports.legendary,
